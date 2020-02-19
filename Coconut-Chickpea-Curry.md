@@ -1,5 +1,6 @@
 # Coconut chickpea Curry 
 ### ingredients
+
 - 1 tbsp coconut oil
 - 1 red onion thinly sliced
 - 3 cloves garlic minced
@@ -14,7 +15,8 @@
 - 1 + 3/4 cups cooked chickpeas
 - 1 lime of juice
 - chopped sprig fresh coriander for serving  
-###Instructions  
+##Instructions  
+
 1. in large pan cook onion in oil till soft and lightly brown 
 2. tern heat down to mediam and add garlic and ginger 
 3. add in garam masala, turmeric, black pepper, cayenne pepper, and salt tosting for 30 seconds.
