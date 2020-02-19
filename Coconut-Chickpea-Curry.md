@@ -13,7 +13,7 @@
 - 1 + 1/2 cups coconut milk
 - 1 + 3/4 cups cooked chickpeas
 - 1 lime of juice
-- chopped sprig fresh coriander for serving
+- chopped sprig fresh coriander for serving  
 ###Instructions  
 1. in large pan cook onion in oil till soft and lightly brown 
 2. tern heat down to mediam and add garlic and ginger 
